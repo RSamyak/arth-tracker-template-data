@@ -1,0 +1,87 @@
+[
+  {
+    "id": "open-chase",
+    "date": "2026-01-01",
+    "chunk": "2026-01",
+    "event": "opening",
+    "postings": [
+      {
+        "id": "a",
+        "account": "chase",
+        "amount": "2000.00",
+        "unit": "USD"
+      },
+      {
+        "id": "b",
+        "account": "opening",
+        "amount": "-2000.00",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "open-hdfc",
+    "date": "2026-01-01",
+    "chunk": "2026-01",
+    "event": "opening",
+    "postings": [
+      {
+        "id": "a",
+        "account": "hdfc",
+        "amount": "50000.00",
+        "unit": "INR"
+      },
+      {
+        "id": "b",
+        "account": "opening",
+        "amount": "-50000.00",
+        "unit": "INR"
+      }
+    ]
+  },
+  {
+    "id": "open-pension",
+    "date": "2026-01-01",
+    "chunk": "2026-01",
+    "event": "opening",
+    "postings": [
+      {
+        "id": "a",
+        "account": "pension",
+        "amount": "380000.00",
+        "unit": "INR"
+      },
+      {
+        "id": "b",
+        "account": "opening",
+        "amount": "-380000.00",
+        "unit": "INR"
+      }
+    ]
+  },
+  {
+    "id": "fund",
+    "date": "2026-01-10",
+    "chunk": "2026-01",
+    "payee": "Flexi Cap Fund",
+    "postings": [
+      {
+        "id": "units",
+        "account": "folio",
+        "amount": "200.000",
+        "unit": "FLEXI",
+        "cost": {
+          "amount": "10000.00",
+          "unit": "INR"
+        }
+      },
+      {
+        "id": "bank",
+        "account": "hdfc",
+        "amount": "-10000.00",
+        "unit": "INR",
+        "line": "h1"
+      }
+    ]
+  }
+]

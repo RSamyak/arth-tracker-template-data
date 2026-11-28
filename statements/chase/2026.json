@@ -1,0 +1,18 @@
+[
+  {
+    "id": "c1",
+    "date": "2026-03-31",
+    "chunk": "2026",
+    "amount": "4000.00",
+    "unit": "USD",
+    "description": "ACME PAYROLL"
+  },
+  {
+    "id": "c2",
+    "date": "2026-04-02",
+    "chunk": "2026",
+    "amount": "-1010.00",
+    "unit": "USD",
+    "description": "WISE TRANSFER"
+  }
+]

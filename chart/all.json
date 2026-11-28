@@ -1,0 +1,182 @@
+[
+  {
+    "id": "FLEXI",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Flexi Cap Fund",
+    "kind": "security",
+    "decimals": 3
+  },
+  {
+    "id": "INR",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Indian rupee",
+    "kind": "currency",
+    "decimals": 2
+  },
+  {
+    "id": "USD",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "US dollar",
+    "kind": "currency",
+    "decimals": 2
+  },
+  {
+    "id": "amex",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Amex card",
+    "parent": "liabilities",
+    "unit": "USD",
+    "institution": "Amex"
+  },
+  {
+    "id": "assets",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Assets",
+    "class": "asset"
+  },
+  {
+    "id": "bank",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Bank accounts",
+    "parent": "assets"
+  },
+  {
+    "id": "chase",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Chase checking",
+    "parent": "bank",
+    "unit": "USD",
+    "institution": "Chase"
+  },
+  {
+    "id": "dining",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Dining",
+    "parent": "food"
+  },
+  {
+    "id": "equity",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Equity",
+    "class": "equity"
+  },
+  {
+    "id": "expenses",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Expenses",
+    "class": "expense"
+  },
+  {
+    "id": "fees",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Fees",
+    "parent": "expenses"
+  },
+  {
+    "id": "folio",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Flexi Cap Fund",
+    "parent": "investments",
+    "unit": "FLEXI"
+  },
+  {
+    "id": "food",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Food",
+    "parent": "expenses"
+  },
+  {
+    "id": "groceries",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Groceries",
+    "parent": "food"
+  },
+  {
+    "id": "hdfc",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "HDFC savings",
+    "parent": "bank",
+    "unit": "INR",
+    "institution": "HDFC"
+  },
+  {
+    "id": "income",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Income",
+    "class": "income"
+  },
+  {
+    "id": "investments",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Investments",
+    "parent": "assets"
+  },
+  {
+    "id": "liabilities",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Liabilities",
+    "class": "liability"
+  },
+  {
+    "id": "opening",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Opening balances",
+    "parent": "equity"
+  },
+  {
+    "id": "pension",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Pension",
+    "parent": "investments",
+    "unit": "INR",
+    "value": "stated"
+  },
+  {
+    "id": "riya",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Riya",
+    "parent": "assets"
+  },
+  {
+    "id": "salary",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Salary",
+    "parent": "income"
+  },
+  {
+    "id": "tax",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Tax",
+    "parent": "expenses"
+  },
+  {
+    "id": "unsorted",
+    "date": "2026-01-01",
+    "chunk": "all",
+    "name": "Unsorted",
+    "parent": "expenses"
+  }
+]

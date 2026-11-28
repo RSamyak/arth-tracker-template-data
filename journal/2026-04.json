@@ -1,0 +1,104 @@
+[
+  {
+    "id": "wise",
+    "date": "2026-04-02",
+    "chunk": "2026-04",
+    "payee": "Wise",
+    "postings": [
+      {
+        "id": "out",
+        "account": "chase",
+        "amount": "-1010.00",
+        "unit": "USD",
+        "line": "c2"
+      },
+      {
+        "id": "fee",
+        "account": "fees",
+        "amount": "10.00",
+        "unit": "USD"
+      },
+      {
+        "id": "in",
+        "account": "hdfc",
+        "amount": "84120.00",
+        "unit": "INR",
+        "cost": {
+          "amount": "1000.00",
+          "unit": "USD"
+        },
+        "date": "2026-04-04",
+        "line": "h2"
+      }
+    ]
+  },
+  {
+    "id": "dinner",
+    "date": "2026-04-03",
+    "chunk": "2026-04",
+    "payee": "Saffron",
+    "postings": [
+      {
+        "id": "card",
+        "account": "amex",
+        "amount": "-100.00",
+        "unit": "USD",
+        "line": "a1"
+      },
+      {
+        "id": "food",
+        "account": "dining",
+        "amount": "60.00",
+        "unit": "USD"
+      },
+      {
+        "id": "riya",
+        "account": "riya",
+        "amount": "40.00",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "groceries",
+    "date": "2026-04-05",
+    "chunk": "2026-04",
+    "payee": "Green Grocer",
+    "postings": [
+      {
+        "id": "bank",
+        "account": "hdfc",
+        "amount": "-2350.00",
+        "unit": "INR",
+        "line": "h3"
+      },
+      {
+        "id": "food",
+        "account": "groceries",
+        "amount": "2350.00",
+        "unit": "INR"
+      }
+    ]
+  },
+  {
+    "id": "repaid",
+    "date": "2026-04-20",
+    "chunk": "2026-04",
+    "payee": "Riya",
+    "note": "Her share of dinner.  No line yet on the statement.",
+    "postings": [
+      {
+        "id": "in",
+        "account": "chase",
+        "amount": "40.00",
+        "unit": "USD"
+      },
+      {
+        "id": "riya",
+        "account": "riya",
+        "amount": "-40.00",
+        "unit": "USD"
+      }
+    ]
+  }
+]

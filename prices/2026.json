@@ -1,0 +1,26 @@
+[
+  {
+    "id": "usd-jan",
+    "date": "2026-01-01",
+    "chunk": "2026",
+    "commodity": "USD",
+    "price": "85.00",
+    "unit": "INR"
+  },
+  {
+    "id": "flexi-mar",
+    "date": "2026-03-31",
+    "chunk": "2026",
+    "commodity": "FLEXI",
+    "price": "52.400",
+    "unit": "INR"
+  },
+  {
+    "id": "usd-apr",
+    "date": "2026-04-04",
+    "chunk": "2026",
+    "commodity": "USD",
+    "price": "84.12",
+    "unit": "INR"
+  }
+]

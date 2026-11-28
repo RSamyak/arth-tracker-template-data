@@ -1,0 +1,29 @@
+[
+  {
+    "id": "pay",
+    "date": "2026-03-31",
+    "chunk": "2026-03",
+    "payee": "Acme",
+    "postings": [
+      {
+        "id": "gross",
+        "account": "salary",
+        "amount": "-5000.00",
+        "unit": "USD"
+      },
+      {
+        "id": "tax",
+        "account": "tax",
+        "amount": "1000.00",
+        "unit": "USD"
+      },
+      {
+        "id": "net",
+        "account": "chase",
+        "amount": "4000.00",
+        "unit": "USD",
+        "line": "c1"
+      }
+    ]
+  }
+]

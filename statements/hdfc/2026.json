@@ -1,0 +1,37 @@
+[
+  {
+    "id": "h1",
+    "date": "2026-01-10",
+    "chunk": "2026",
+    "amount": "-10000.00",
+    "unit": "INR",
+    "description": "NEFT FLEXI CAP FUND",
+    "balance": "40000.00"
+  },
+  {
+    "id": "h2",
+    "date": "2026-04-04",
+    "chunk": "2026",
+    "amount": "84120.00",
+    "unit": "INR",
+    "description": "WISE INWARD REMITTANCE",
+    "balance": "124120.00"
+  },
+  {
+    "id": "h3",
+    "date": "2026-04-05",
+    "chunk": "2026",
+    "amount": "-2350.00",
+    "unit": "INR",
+    "description": "UPI GREEN GROCER",
+    "balance": "121770.00"
+  },
+  {
+    "id": "h4",
+    "date": "2026-04-30",
+    "chunk": "2026",
+    "balance": "121770.00",
+    "unit": "INR",
+    "description": "Closing balance"
+  }
+]
