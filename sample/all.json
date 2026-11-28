@@ -1,0 +1,14 @@
+[
+  {
+    "id": "bread",
+    "date": "2026-11-01",
+    "text": "Bread",
+    "done": true
+  },
+  {
+    "id": "milk",
+    "date": "2026-11-01",
+    "text": "Milk, two litres",
+    "done": false
+  }
+]
